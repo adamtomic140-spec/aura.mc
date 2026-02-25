@@ -1,0 +1,13 @@
+{
+  "name": "auramc-monitor-bot",
+  "version": "1.0.0",
+  "description": "AURA MC Server Monitor Bot - Joins server, jumps randomly, alerts via Telegram if server is down",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.23.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
